@@ -37,10 +37,10 @@ events_id = []
 for event in events:
     events_id.append(event['markets'][0]['conditionId'])
 
-print(events_id[28])
+
 # Step 3: Download trade data for each condition ID
-num = 29
-for id in events_id[29:]:
+num = 0
+for id in events_id[]:
     # API endpoint to get trade data
     url = "https://data-api.polymarket.com/trades"
     all_trades = []
